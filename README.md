@@ -3,6 +3,8 @@
 A simple and clean Todo App built using HTML, CSS and JavaScript.
 It allows users to add todos with due dates, delete them and persist data using browser localStorage, so todos remain even after a page refresh.
 
+
+
 🚀 Features
 
 ➕ Add a todo with a due date
@@ -15,6 +17,8 @@ It allows users to add todos with due dates, delete them and persist data using 
 
 🎨 Simple and responsive UI using CSS Grid
 
+
+
 🛠️ Tech Stack
 
 HTML – Structure
@@ -24,6 +28,8 @@ CSS – Styling (CSS Grid)
 JavaScript – Logic & DOM manipulation
 
 Browser localStorage – Data persistence
+
+
 
 📂 Project Structure
 todo-app/
@@ -37,9 +43,13 @@ todo-app/
 
 A minimal Todo App with input fields for task name and due date, along with Add and Delete buttons.
 
+
+
 ⚙️ How to Run the Project Locally
+
 1️⃣ Download or Clone the Repository
-git clone https://github.com/your-username/todo-app.git
+
+git clone https://github.com/Preaah05/simple-Todo-App.git
 
 
 OR
@@ -59,6 +69,7 @@ Open index.html in any modern browser
 
 ✅ That’s it — no server or installation needed!
 
+
 🧠 How It Works
 
 Todos are stored as objects:
@@ -73,6 +84,8 @@ localStorage.setItem('todoList', JSON.stringify(todoList));
 
 On page load, todos are retrieved from localStorage and rendered on screen.
 
+
+
 📌 Possible Improvements
 
 ✏️ Edit existing todos
@@ -84,6 +97,8 @@ On page load, todos are retrieved from localStorage and rendered on screen.
 🌙 Dark mode
 
 ⚛️ Convert to React
+
+
 
 🤝 Contributing
 
